@@ -91,7 +91,7 @@ $$\text{Weight}_i = \sqrt{C_i} \times B_i$$
 ## 4. Installation
 
 ```bash
-pip install agent-arbitration
+pip install "git+https://github.com/devsoniclk/agent-arbitration.git"
 ```
 
 Or install in editable mode for local development:
